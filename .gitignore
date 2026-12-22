@@ -1,0 +1,13 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Temporary / local artifacts
+_repos/
+_portfolio-handoff/
+.playwright-mcp/
+*.log
+
+# Environment files
+.env
+.env.*
